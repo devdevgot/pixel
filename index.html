@@ -1,49 +1,1030 @@
-Гибрат Асылхан
-Обо мне
-Результаты
-Написать в WhatsApp
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Гибрат Асылхан — таргетолог с 4 годами опыта. Портфолио и результаты рекламных кампаний.">
+  <title>Гибрат Асылхан — таргетированная реклама</title>
 
-ТАРГЕТОЛОГ
-Таргетированная реклама для вашего бизнеса
-Гибрат Асылхан — таргетолог с 4 годами опыта
-Опыт в строительстве, онлайн-школах, медклиниках и других нишах
-Написать в WhatsApp
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
 
-ЗНАКОМСТВО
-Обо мне
-Гибрат Асылхан — таргетолог с 4 годами опыта.
-Опыт в строительстве, онлайн-школах, медклиниках и других нишах.
-ПОРТФОЛИО
-Мои результаты
-Оригинальные скриншоты рекламных кампаний. Нажмите на изображение, чтобы рассмотреть его крупнее.
-01
-Рекламная кампания
+  <style>
+    :root {
+      --text: #172331;
+      --muted: #526174;
+      --blue: #2868b5;
+      --blue-dark: #174f93;
+      --line: #dce5ef;
+      --soft: #f5f8fc;
+    }
 
-02
-Рекламная кампания
+    * {
+      box-sizing: border-box;
+    }
 
-03
-Рекламная кампания
+    html {
+      scroll-behavior: smooth;
+    }
 
-04
-Рекламная кампания
+    body {
+      margin: 0;
+      background: #fff;
+      color: var(--text);
+      font-family: "Montserrat", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
 
-05
-Рекламная кампания
+    button,
+    input,
+    select,
+    textarea {
+      font-family: "Montserrat", sans-serif;
+    }
 
-06
-Рекламная кампания
+    button {
+      cursor: pointer;
+    }
 
-07
-Рекламная кампания
+    a {
+      color: inherit;
+    }
 
-08
-Рекламная кампания
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 4px;
+    }
 
-09
-Рекламная кампания
+    .container {
+      width: min(1180px, calc(100% - 48px));
+      margin-inline: auto;
+    }
 
+    section {
+      scroll-margin-top: 105px;
+    }
 
-Написать на WhatsApp
+    h1,
+    h2,
+    p {
+      margin-top: 0;
+    }
 
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(255, 255, 255, .96);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(16px);
+    }
+
+    .header-inner {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      gap: 36px;
+    }
+
+    .brand {
+      flex-shrink: 0;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -.035em;
+      text-decoration: none;
+    }
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      margin-left: auto;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      transition: color .2s;
+    }
+
+    .nav-link:hover {
+      color: var(--blue);
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 14px 22px;
+      border: 1px solid var(--blue-dark);
+      border-radius: 10px;
+      background: var(--blue-dark);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.4;
+      text-align: center;
+      text-decoration: none;
+      transition: background .2s, transform .2s, box-shadow .2s;
+    }
+
+    .button:hover {
+      background: #103e78;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(23, 79, 147, .18);
+    }
+
+    .button svg {
+      width: 17px;
+      height: 17px;
+      flex: none;
+    }
+
+    .header-cta {
+      min-height: 44px;
+      padding: 11px 17px;
+    }
+
+    .menu-toggle {
+      display: none;
+      margin-left: auto;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: #fff;
+      color: var(--text);
+    }
+
+    .menu-toggle svg {
+      width: 21px;
+      height: 21px;
+    }
+
+    .hero {
+      padding: clamp(62px, 8vw, 116px) 0 clamp(76px, 9vw, 120px);
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+      align-items: center;
+      gap: clamp(40px, 6vw, 92px);
+    }
+
+    .eyebrow {
+      margin: 0 0 24px;
+      color: var(--blue-dark);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-bottom: 29px;
+      font-size: clamp(42px, 5.1vw, 72px);
+      line-height: 1.08;
+      letter-spacing: -.06em;
+      font-weight: 800;
+      overflow-wrap: normal;
+      word-break: normal;
+      hyphens: none;
+    }
+
+    .heading-word {
+      white-space: nowrap;
+    }
+
+    .hero-role {
+      margin-bottom: 14px;
+      font-size: clamp(17px, 1.8vw, 21px);
+      line-height: 1.5;
+      font-weight: 700;
+    }
+
+    .hero-description {
+      max-width: 535px;
+      margin-bottom: 32px;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.8;
+      font-weight: 500;
+    }
+
+    .hero-cta {
+      min-width: 228px;
+    }
+
+    .portrait-frame {
+      position: relative;
+      margin: 0;
+      overflow: hidden;
+      border-radius: 24px;
+      background: #e8edf2;
+      box-shadow: 0 28px 70px rgba(25, 58, 95, .14);
+    }
+
+    .portrait-frame img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1.08;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .portrait-frame::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(255, 255, 255, .28);
+      border-radius: inherit;
+      pointer-events: none;
+    }
+
+    .about {
+      padding: 82px 0;
+      background: var(--soft);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .about-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 70px;
+      align-items: start;
+    }
+
+    .section-kicker {
+      margin: 0 0 16px;
+      color: var(--blue-dark);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin-bottom: 0;
+      font-size: clamp(32px, 4vw, 48px);
+      line-height: 1.15;
+      letter-spacing: -.05em;
+      font-weight: 800;
+    }
+
+    .about-copy {
+      max-width: 620px;
+      padding-top: 8px;
+    }
+
+    .about-lead {
+      margin-bottom: 18px;
+      font-size: clamp(19px, 2.2vw, 25px);
+      line-height: 1.5;
+      font-weight: 700;
+      letter-spacing: -.025em;
+    }
+
+    .about-detail {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.8;
+      font-weight: 500;
+    }
+
+    .results {
+      padding: 104px 0 120px;
+    }
+
+    .results-heading {
+      margin-bottom: 38px;
+    }
+
+    .results-heading h2 {
+      margin-bottom: 14px;
+    }
+
+    .results-intro {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .results-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .result-card {
+      min-width: 0;
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fff;
+      box-shadow: 0 10px 32px rgba(29, 61, 99, .055);
+    }
+
+    .result-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 5px 5px 15px;
+      gap: 12px;
+    }
+
+    .result-number {
+      color: var(--blue-dark);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+
+    .result-label {
+      color: #738196;
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .case-open {
+      display: block;
+      width: 100%;
+      padding: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      background: #f7f9fc;
+      cursor: zoom-in;
+    }
+
+    .case-open:hover {
+      border-color: #9bbce1;
+    }
+
+    .case-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .site-footer {
+      border-top: 1px solid var(--line);
+      background: var(--soft);
+    }
+
+    .footer-inner {
+      min-height: 160px;
+      padding-top: 30px;
+      padding-bottom: calc(100px + env(safe-area-inset-bottom));
+    }
+
+    .floating-contact {
+      display: flex;
+      position: fixed;
+      z-index: 40;
+      right: max(24px, env(safe-area-inset-right));
+      bottom: calc(18px + env(safe-area-inset-bottom));
+      min-height: 54px;
+      box-shadow: 0 12px 30px rgba(23, 79, 147, .28);
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 76px 24px 28px;
+      background: rgba(12, 22, 36, .9);
+    }
+
+    .lightbox.is-open {
+      display: flex;
+    }
+
+    .lightbox-image {
+      display: block;
+      max-width: min(100%, 1200px);
+      max-height: calc(100dvh - 110px);
+      width: auto;
+      height: auto;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 20px;
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border: 1px solid rgba(255, 255, 255, .4);
+      border-radius: 10px;
+      background: rgba(255, 255, 255, .12);
+      color: #fff;
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, .25);
+    }
+
+    .lightbox-close svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .lightbox-close:focus-visible {
+      outline-color: #fff;
+    }
+
+    @media (max-width: 1000px) {
+      .header-inner {
+        gap: 20px;
+      }
+
+      .header-nav {
+        gap: 20px;
+      }
+
+      .hero-inner {
+        gap: 38px;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .container {
+        width: min(100% - 36px, 560px);
+      }
+
+      .header-inner {
+        min-height: 68px;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        font-size: 15px;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .header-nav {
+        display: none;
+        flex-basis: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        margin: -1px 0 16px;
+        padding-top: 7px;
+        border-top: 1px solid var(--line);
+      }
+
+      .header-nav.is-open {
+        display: flex;
+      }
+
+      .nav-link {
+        padding: 13px 2px;
+      }
+
+      .header-cta {
+        margin-top: 8px;
+      }
+
+      .hero {
+        padding: 55px 0 75px;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 42px;
+      }
+
+      .eyebrow {
+        margin-bottom: 18px;
+      }
+
+      h1 {
+        font-size: clamp(24px, 7.5vw, 44px);
+        margin-bottom: 24px;
+      }
+
+      .portrait-frame {
+        width: min(100%, 520px);
+      }
+
+      .about {
+        padding: 67px 0;
+      }
+
+      .about-inner {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .about-copy {
+        padding-top: 0;
+      }
+
+      .results {
+        padding: 76px 0 90px;
+      }
+
+      .results-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .footer-inner {
+        padding-top: 42px;
+        padding-bottom: calc(115px + env(safe-area-inset-bottom));
+      }
+
+      .floating-contact {
+        left: max(18px, env(safe-area-inset-left));
+        right: max(18px, env(safe-area-inset-right));
+        bottom: calc(14px + env(safe-area-inset-bottom));
+      }
+
+      .result-card {
+        padding: 12px;
+      }
+
+      .lightbox {
+        padding: 74px 12px 24px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .button,
+      .nav-link {
+        transition: none;
+      }
+
+      .button:hover {
+        transform: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero">Гибрат Асылхан</a>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Открыть меню"
+        aria-controls="header-nav"
+        aria-expanded="false"
+      >
+        <i data-lucide="menu"></i>
+      </button>
+
+      <nav class="header-nav" id="header-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="#about">Обо мне</a>
+        <a class="nav-link" href="#cases">Результаты</a>
+        <a
+          class="button header-cta"
+          href="https://wa.me/77714535935"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Написать в WhatsApp
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Таргетолог</p>
+
+          <h1 id="hero-title">
+            <span class="heading-word">Таргетированная</span>
+            реклама для вашего бизнеса
+          </h1>
+
+          <p class="hero-role">
+            Гибрат Асылхан — таргетолог с 4 годами опыта
+          </p>
+
+          <p class="hero-description">
+            Опыт в строительстве, онлайн-школах, медклиниках и других нишах
+          </p>
+
+          <a
+            class="button hero-cta"
+            id="hero-contact"
+            href="https://wa.me/77714535935"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Написать в WhatsApp
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+        <figure class="portrait-frame">
+          <img
+            id="hero-portrait"
+            src="https://i.ibb.co/vvdrPgDq/IMG-5999.jpg"
+            alt="Портрет Гибрата Асылхана"
+            fetchpriority="high"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="container about-inner">
+        <div>
+          <p class="section-kicker">Знакомство</p>
+          <h2 id="about-title">Обо мне</h2>
+        </div>
+
+        <div class="about-copy">
+          <p class="about-lead">
+            Гибрат Асылхан — таргетолог с 4 годами опыта.
+          </p>
+          <p class="about-detail">
+            Опыт в строительстве, онлайн-школах, медклиниках и других нишах.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="results" id="cases" aria-labelledby="cases-title">
+      <div class="container">
+        <div class="results-heading">
+          <p class="section-kicker">Портфолио</p>
+          <h2 id="cases-title">Мои результаты</h2>
+          <p class="results-intro">
+            Оригинальные скриншоты рекламных кампаний.
+            Нажмите на изображение, чтобы рассмотреть его крупнее.
+          </p>
+        </div>
+
+        <div class="results-grid">
+          <article class="result-card" id="case-1">
+            <div class="result-meta">
+              <span class="result-number">01</span>
+              <span class="result-label">Рекламная кампания</span>
+            </div>
+
+            <button
+              class="case-open"
+              id="slot-1"
+              type="button"
+              aria-label="Увеличить кейс 01: Бронирование. Крео 2"
+            >
+              <img
+                class="case-image"
+                id="case-image-1"
+                src="https://i.ibb.co/V0GnDGNL/D2-D6-FB83-389-C-4-AAC-9227-F016-D4436-C3-D.png"
+                alt="Бронирование: 87 лидов с сайта, цена за лид 2,03 $, затраты 176,61 $"
+                loading="lazy"
+              >
+            </button>
+          </article>
+
+          <article class="result-card" id="case-2">
+            <div class="result-meta">
+              <span class="result-number">02</span>
+              <span class="result-label">Рекламная кампания</span>
+            </div>
+
+            <button
+              class="case-open"
+              id="slot-2"
+              type="button"
+              aria-label="Увеличить кейс 02: New Engagement Campaign"
+            >
+              <img
+                class="case-image"
+                id="case-image-2"
+                src="https://i.ibb.co/214nYpth/0-CBA15-B9-EA65-4383-98-F8-ED1411-A650-DC.png"
+                alt="893 начатые переписки, цена 0,93 $, затраты 830,49 $"
+                loading="lazy"
+              >
+            </button>
+          </article>
+
+          <article class="result-card" id="case-3">
+            <div class="result-meta">
+              <span class="result-number">03</span>
+              <span class="result-label">Рекламная кампания</span>
+            </div>
+
+            <button
+              class="case-open"
+              id="slot-3"
+              type="button"
+              aria-label="Увеличить кейс 03: Кампания старая из Инсты"
+            >
+              <img
+                class="case-image"
+                id="case-image-3"
+                src="https://i.ibb.co/7wcdkWG/24-FAEA81-76-D7-4-B2-F-9027-D24-D5494-CCA5.png"
+                alt="156 начатых переписок, цена 1,05 $, затраты 163,8 $"
+                loading="lazy"
+              >
+            </button>
+          </article>
+
+          <article class="result-card" id="case-4">
+            <div class="result-meta">
+              <span class="result-number">04</span>
+              <span class="result-label">Рекламная кампания</span>
+            </div>
+
+            <button
+              class="case-open"
+              id="slot-4"
+              type="button"
+              aria-label="Увеличить кейс 04: New Engagement Campaign"
+            >
+              <img
+                class="case-image"
+                id="case-image-4"
+                src="https://i.ibb.co/d0fJTcF5/FDFEF8-A4-66-E1-4-C27-8805-782-DD88-D615-A.jpg"
+                alt="327 начатых переписок, цена 2,03 $, затраты 663,81 $"
+                loading="lazy"
+              >
+            </button>
+          </article>
+
+          <article class="result-card" id="case-5">
+            <div class="result-meta">
+              <span class="result-number">05</span>
+              <span class="result-label">Рекламная кампания</span>
+            </div>
+
+            <button
+              class="case-open"
+              id="slot-5"
+              type="button"
+              aria-label="Увеличить кейс 05: Кампания для продаж курса"
+            >
+              <img
+                class="case-image"
+                id="case-image-5"
+                src="https://i.ibb.co/rGpzC9xZ/FDFEF8-A4-66-E1-4-C27-8805-782-DD88-D615-A.jpg"
+                alt="Кампания для продаж курса: 234 начатые переписки, цена 2,01 $, затраты 470,34 $"
+                loading="lazy"
+              >
+            </button>
+          </article>
+
+          <article class="result-card" id="case-6">
+            <div class="result-meta">
+              <span class="result-number">06</span>
+              <span class="result-label">Рекламная кампания</span>
+            </div>
+
+            <button
+              class="case-open"
+              id="slot-6"
+              type="button"
+              aria-label="Увеличить кейс 06: Пересадка бровей, видео 3"
+            >
+              <img
+                class="case-image"
+                id="case-image-6"
+                src="https://i.ibb.co/hR8w8L4q/IMG-9255.jpg"
+                alt="Пересадка бровей, видео 3: 361 клик по ссылке, цена 0,06 $, затраты 21,14 $"
+                loading="lazy"
+              >
+            </button>
+          </article>
+
+          <article class="result-card" id="case-7">
+            <div class="result-meta">
+              <span class="result-number">07</span>
+              <span class="result-label">Рекламная кампания</span>
+            </div>
+
+            <button
+              class="case-open"
+              id="slot-7"
+              type="button"
+              aria-label="Увеличить кейс 07: Instagram Reels 1"
+            >
+              <img
+                class="case-image"
+                id="case-image-7"
+                src="https://i.ibb.co/RpfNnsP3/IMG-9255.jpg"
+                alt="Instagram Reels 1: 1,7 тыс. кликов по ссылке, цена 0,02 $, затраты 27,74 $"
+                loading="lazy"
+              >
+            </button>
+          </article>
+
+          <article class="result-card" id="case-8">
+            <div class="result-meta">
+              <span class="result-number">08</span>
+              <span class="result-label">Рекламная кампания</span>
+            </div>
+
+            <button
+              class="case-open"
+              id="slot-8"
+              type="button"
+              aria-label="Увеличить кейс 08: Пересадка бровей, видео 2"
+            >
+              <img
+                class="case-image"
+                id="case-image-8"
+                src="https://i.ibb.co/CpLGWQSF/IMG-9257.jpg"
+                alt="Пересадка бровей, видео 2: 381 клик по ссылке, цена 0,06 $, затраты 22,23 $"
+                loading="lazy"
+              >
+            </button>
+          </article>
+
+          <article class="result-card" id="case-9">
+            <div class="result-meta">
+              <span class="result-number">09</span>
+              <span class="result-label">Рекламная кампания</span>
+            </div>
+
+            <button
+              class="case-open"
+              id="slot-9"
+              type="button"
+              aria-label="Увеличить кейс 09: Instagram Reels 2"
+            >
+              <img
+                class="case-image"
+                id="case-image-9"
+                src="https://i.ibb.co/HpgfD4cM/IMG-9257.jpg"
+                alt="Instagram Reels 2: 1,2 тыс. кликов по ссылке, цена 0,02 $, затраты 23,44 $"
+                loading="lazy"
+              >
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-inner"></div>
+  </footer>
+
+  <a
+    class="button floating-contact"
+    id="floating-contact-button"
+    href="https://wa.me/77714535935"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Написать на WhatsApp
+    <i data-lucide="arrow-up-right"></i>
+  </a>
+
+  <div
+    class="lightbox"
+    id="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Увеличенный скриншот рекламной кампании"
+    aria-hidden="true"
+  >
+    <button
+      class="lightbox-close"
+      id="lightbox-close"
+      type="button"
+      aria-label="Закрыть просмотр"
+    >
+      <i data-lucide="x"></i>
+    </button>
+
+    <img
+      class="lightbox-image"
+      id="lightbox-image"
+      src="https://i.ibb.co/V0GnDGNL/D2-D6-FB83-389-C-4-AAC-9227-F016-D4436-C3-D.png"
+      alt="Скриншот рекламной кампании"
+    >
+  </div>
+
+  <script>
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+
+    const menuToggle = document.getElementById("menu-toggle");
+    const headerNav = document.getElementById("header-nav");
+
+    function closeMenu() {
+      headerNav.classList.remove("is-open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Открыть меню");
+    }
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = headerNav.classList.toggle("is-open");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Закрыть меню" : "Открыть меню"
+      );
+    });
+
+    headerNav.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", closeMenu);
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = document.getElementById("lightbox-image");
+    const lightboxClose = document.getElementById("lightbox-close");
+
+    let previousFocus = null;
+
+    function closeLightbox() {
+      lightbox.classList.remove("is-open");
+      lightbox.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+
+      if (previousFocus) {
+        previousFocus.focus();
+      }
+    }
+
+    document.querySelectorAll(".case-open").forEach(button => {
+      button.addEventListener("click", () => {
+        const image = button.querySelector("img");
+
+        previousFocus = button;
+        lightboxImage.src = image.getAttribute("src");
+        lightboxImage.alt = image.alt;
+
+        lightbox.classList.add("is-open");
+        lightbox.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+
+        lightboxClose.focus();
+      });
+    });
+
+    lightboxClose.addEventListener("click", closeLightbox);
+
+    lightbox.addEventListener("click", event => {
+      if (event.target === lightbox) {
+        closeLightbox();
+      }
+    });
+
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        if (lightbox.classList.contains("is-open")) {
+          closeLightbox();
+        } else {
+          closeMenu();
+        }
+      }
+
+      if (
+        event.key === "Tab" &&
+        lightbox.classList.contains("is-open")
+      ) {
+        event.preventDefault();
+        lightboxClose.focus();
+      }
+    });
+  </script>
+</body>
+</html>
