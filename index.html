@@ -12,10 +12,10 @@
 
   <meta
     name="description"
-    content="Гибрат Асылхан — performance-маркетолог и product manager. Привлечение клиентов, развитие продукта и кейсы по рекламным каналам."
+    content="Гибрат Асылхан — таргетолог с 4 годами опыта. Результаты рекламных кампаний."
   >
 
-  <title>Гибрат Асылхан — performance-маркетолог и product manager</title>
+  <title>Гибрат Асылхан — таргетированная реклама</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
 
@@ -165,82 +165,95 @@
     }
 
     .hero {
-      display: grid;
-      grid-template-areas:
-        "portrait heading"
-        "portrait intro"
-        "portrait focus";
-      grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
-      align-items: start;
-      gap: 16px clamp(22px, 4vw, 48px);
+      position: relative;
+      min-height: 520px;
       padding: 38px;
+      overflow: hidden;
     }
 
-    .profile-photo {
-      grid-area: portrait;
-      display: block;
-      width: 100%;
-      aspect-ratio: 1 / 1.1;
-      border-radius: 20px;
-      background: var(--bg);
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: -150px;
+      right: -90px;
+      width: 430px;
+      height: 430px;
+      border-radius: 50%;
+      background: repeating-radial-gradient(
+        circle,
+        transparent 0 51px,
+        rgba(36, 92, 58, .07) 52px 53px
+      );
+      pointer-events: none;
+    }
+
+    .identity {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .identity img {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
       object-fit: cover;
-      object-position: center 40%;
     }
 
-    .profile-heading {
-      grid-area: heading;
+    .identity strong,
+    .identity span {
+      display: block;
+    }
+
+    .identity strong {
+      font-size: 15px;
+    }
+
+    .identity span {
+      margin-top: 3px;
+      color: var(--muted);
+      font-size: 14px;
     }
 
     .hero h1 {
-      margin: 0;
-      font-size: clamp(36px, 5.8vw, 66px);
-      line-height: 1.05;
+      position: relative;
+      z-index: 1;
+      max-width: 850px;
+      margin: 48px 0 22px;
+      font-size: clamp(43px, 6.5vw, 76px);
+      line-height: 1.04;
       letter-spacing: -.065em;
       font-weight: 800;
     }
 
-    .profile-role {
-      margin: 8px 0 0;
-      color: var(--green);
-      font-size: clamp(16px, 2.4vw, 24px);
-      line-height: 1.3;
-      font-weight: 800;
+    .hero h1 span {
+      color: #8b938b;
     }
 
-    .profile-intro {
-      grid-area: intro;
-      max-width: 56ch;
-      margin: 0;
-      color: #536655;
-      font-size: clamp(15px, 2vw, 18px);
-      line-height: 1.5;
+    .hero h1 i {
+      display: inline-block;
+      width: .22em;
+      height: .22em;
+      margin-left: .12em;
+      border-radius: 50%;
+      background: var(--orange);
+      vertical-align: middle;
     }
 
-    .profile-focus {
-      grid-area: focus;
-      align-self: end;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+    .lead {
+      max-width: 630px;
+      margin: 0 0 28px;
+      color: #6d776d;
+      font-size: clamp(17px, 2vw, 20px);
+      line-height: 1.55;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
       gap: 10px;
-    }
-
-    .profile-focus article {
-      padding: 14px 16px;
-      border-radius: 14px;
-      background: #edf3e9;
-    }
-
-    .profile-focus h2 {
-      margin: 0 0 4px;
-      font-size: 15px;
-      font-weight: 800;
-    }
-
-    .profile-focus p {
-      margin: 0;
-      color: #536655;
-      font-size: 14px;
-      line-height: 1.5;
     }
 
     /* Общие блоки */
@@ -257,7 +270,8 @@
       margin-bottom: 28px;
     }
 
-    .section-head h2 {
+    .section-head h2,
+    .about h2 {
       margin: 0;
       font-size: clamp(36px, 5vw, 55px);
       line-height: 1;
@@ -267,44 +281,6 @@
     .section-head p {
       margin: 0;
       color: var(--muted);
-      font-size: 14px;
-    }
-
-    /* Меню кейсов */
-
-    .case-menu {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .case-menu .pill {
-      min-height: 44px;
-      padding: 9px 16px;
-    }
-
-    .case-menu .pill[aria-expanded="true"] {
-      border-color: var(--green);
-      background: var(--green);
-      color: #fff;
-    }
-
-    .case-panel {
-      margin-top: 22px;
-      padding-top: 22px;
-      border-top: 1px solid #dce4da;
-    }
-
-    .case-panel h3 {
-      margin: 0;
-      font-size: clamp(24px, 3vw, 32px);
-      line-height: 1.15;
-      letter-spacing: -.04em;
-    }
-
-    .case-panel > p {
-      margin: 8px 0 0;
-      color: #536655;
       font-size: 14px;
     }
 
@@ -381,6 +357,42 @@
 
     .open {
       margin-top: 14px;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    /* Обо мне */
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1.35fr;
+      gap: 40px;
+    }
+
+    .about-copy {
+      margin: 0;
+      font-size: clamp(20px, 2.5vw, 27px);
+      line-height: 1.4;
+      letter-spacing: -.035em;
+      font-weight: 700;
+    }
+
+    .about-copy span {
+      color: #879087;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 24px;
+    }
+
+    .tags span {
+      padding: 9px 13px;
+      border: 1px solid #dce4da;
+      border-radius: 99px;
+      color: #536655;
       font-size: 13px;
       font-weight: 700;
     }
@@ -479,13 +491,16 @@
 
       .nav {
         min-height: 62px;
-        gap: 8px;
-        padding: 10px 12px;
+        padding: 10px 16px;
         border-radius: 20px;
       }
 
       .navlinks {
-        gap: 10px;
+        gap: 14px;
+      }
+
+      .navlinks .nav-section {
+        display: none;
       }
 
       .navlinks .pill {
@@ -499,22 +514,20 @@
       }
 
       .hero {
-        grid-template-areas:
-          "portrait heading"
-          "intro intro"
-          "focus focus";
-        grid-template-columns: clamp(76px, 18vw, 110px) minmax(0, 1fr);
-        align-items: center;
-        gap: 14px;
-        padding: 22px 20px;
+        min-height: 0;
+        padding: 26px 22px 30px;
       }
 
-      .profile-photo {
-        border-radius: 14px;
+      .hero::after {
+        top: -100px;
+        right: -130px;
+        width: 300px;
+        height: 300px;
       }
 
       .hero h1 {
-        font-size: clamp(26px, 6vw, 42px);
+        margin: 45px 0 20px;
+        font-size: clamp(38px, 9.3vw, 60px);
       }
 
       .panel {
@@ -535,6 +548,11 @@
         min-height: 240px;
       }
 
+      .about {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
       .footer {
         padding: 38px 22px calc(30px + env(safe-area-inset-bottom));
         border-radius: 22px 22px 0 0;
@@ -542,6 +560,11 @@
 
       .footer-bottom {
         flex-direction: column;
+      }
+
+      .actions .pill {
+        flex: 1;
+        white-space: nowrap;
       }
     }
 
@@ -563,7 +586,8 @@
       <a class="brand" href="#top">Гибрат Асылхан</a>
 
       <div class="navlinks">
-        <a href="#cases">Кейсы</a>
+        <a class="nav-section" href="#cases">Результаты</a>
+        <a class="nav-section" href="#about">Обо мне</a>
 
         <a
           class="pill light"
@@ -578,101 +602,75 @@
   </header>
 
   <main class="wrap">
-    <section class="hero" id="top" aria-labelledby="about">
-      <img
-        class="profile-photo"
-        src="https://i.ibb.co/vvdrPgDq/IMG-5999.jpg"
-        alt="Гибрат Асылхан"
-      >
+    <section class="hero" id="top">
+      <div class="identity">
+        <img
+          src="https://i.ibb.co/vvdrPgDq/IMG-5999.jpg"
+          alt="Гибрат Асылхан"
+        >
 
-      <div class="profile-heading">
-        <h1 id="about">Гибрат Асылхан</h1>
-        <p class="profile-role">Performance-маркетолог и product manager</p>
+        <div>
+          <strong>Гибрат Асылхан</strong>
+          <span>Таргетолог · 4 года опыта</span>
+        </div>
       </div>
 
-      <p class="profile-intro">
-        Помогаю бизнесу привлекать клиентов и развивать продукт.
-        Работал со строительными компаниями, онлайн-школами и медклиниками.
+      <h1>
+        Реклама, которая
+        <span>работает на ваш бизнес</span><i></i>
+      </h1>
+
+      <p class="lead">
+        Настраиваю таргетированную рекламу для бизнеса.
+        Опыт в строительстве, онлайн-школах, медклиниках
+        и других нишах.
       </p>
 
-      <div class="profile-focus">
-        <article>
-          <h2>Реклама и аналитика</h2>
-          <p>4 года в таргетированной рекламе. Запускаю кампании и оцениваю стоимость заявки.</p>
-        </article>
+      <div class="actions">
+        <a
+          class="pill"
+          href="https://wa.me/77714535935"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Написать в WhatsApp
+        </a>
 
-        <article>
-          <h2>Управление продуктом</h2>
-          <p>Изучаю потребности пользователей, проверяю гипотезы и определяю приоритеты развития продукта.</p>
-        </article>
+        <a class="pill light" href="#cases">
+          Смотреть результаты
+        </a>
       </div>
     </section>
 
-    <section class="panel" id="cases" aria-labelledby="cases-title">
+    <section class="panel" id="cases">
       <div class="section-head">
-        <h2 id="cases-title">Кейсы</h2>
+        <h2>Результаты</h2>
+        <p>Нажмите на скриншот, чтобы увеличить</p>
       </div>
 
-      <div class="case-menu" role="group" aria-label="Категории кейсов">
-        <button class="pill light" type="button" aria-expanded="false" aria-controls="cases-all">Все кейсы</button>
-        <button class="pill light" type="button" aria-expanded="false" aria-controls="cases-facebook">Facebook</button>
-        <button class="pill light" type="button" aria-expanded="false" aria-controls="cases-google">Google</button>
-        <button class="pill light" type="button" aria-expanded="false" aria-controls="cases-yandex">Яндекс</button>
-        <button class="pill light" type="button" aria-expanded="false" aria-controls="cases-tiktok">TikTok</button>
-        <button class="pill light" type="button" aria-expanded="false" aria-controls="cases-vk">ВК</button>
-        <button class="pill light" type="button" aria-expanded="false" aria-controls="cases-telegram">Телеграмм</button>
-        <button class="pill light" type="button" aria-expanded="false" aria-controls="cases-chatgpt">ChatGPT</button>
-        <button class="pill light" type="button" aria-expanded="false" aria-controls="cases-promotion">Продвижение</button>
-      </div>
+      <div class="grid" id="grid"></div>
+    </section>
 
-      <section class="case-panel" id="cases-all" aria-labelledby="cases-all-title" hidden>
-        <div class="section-head">
-          <h3 id="cases-all-title">Все кейсы</h3>
-          <p>Нажмите на скриншот, чтобы увеличить</p>
+    <section class="panel about" id="about">
+      <h2>Обо мне</h2>
+
+      <div>
+        <p class="about-copy">
+          Я Гибрат Асылхан, таргетолог с 4 годами опыта.
+
+          <span>
+            Работаю с проектами в разных нишах и помогаю
+            бизнесу находить своих клиентов.
+          </span>
+        </p>
+
+        <div class="tags">
+          <span>Строительство</span>
+          <span>Онлайн-школы</span>
+          <span>Медклиники</span>
+          <span>Другие ниши</span>
         </div>
-
-        <div class="grid" id="grid"></div>
-      </section>
-
-      <section class="case-panel" id="cases-facebook" aria-labelledby="cases-facebook-title" hidden>
-        <h3 id="cases-facebook-title">Facebook реклама</h3>
-        <p>Кейсы пока не опубликованы.</p>
-      </section>
-
-      <section class="case-panel" id="cases-google" aria-labelledby="cases-google-title" hidden>
-        <h3 id="cases-google-title">Google реклама</h3>
-        <p>Кейсы пока не опубликованы.</p>
-      </section>
-
-      <section class="case-panel" id="cases-yandex" aria-labelledby="cases-yandex-title" hidden>
-        <h3 id="cases-yandex-title">Яндекс реклама</h3>
-        <p>Кейсы пока не опубликованы.</p>
-      </section>
-
-      <section class="case-panel" id="cases-tiktok" aria-labelledby="cases-tiktok-title" hidden>
-        <h3 id="cases-tiktok-title">TikTok реклама</h3>
-        <p>Кейсы пока не опубликованы.</p>
-      </section>
-
-      <section class="case-panel" id="cases-vk" aria-labelledby="cases-vk-title" hidden>
-        <h3 id="cases-vk-title">ВК реклама</h3>
-        <p>Кейсы пока не опубликованы.</p>
-      </section>
-
-      <section class="case-panel" id="cases-telegram" aria-labelledby="cases-telegram-title" hidden>
-        <h3 id="cases-telegram-title">Телеграмм реклама</h3>
-        <p>Кейсы пока не опубликованы.</p>
-      </section>
-
-      <section class="case-panel" id="cases-chatgpt" aria-labelledby="cases-chatgpt-title" hidden>
-        <h3 id="cases-chatgpt-title">ChatGPT реклама</h3>
-        <p>Кейсы пока не опубликованы.</p>
-      </section>
-
-      <section class="case-panel" id="cases-promotion" aria-labelledby="cases-promotion-title" hidden>
-        <h3 id="cases-promotion-title">Продвижение</h3>
-        <p>Кейсы пока не опубликованы.</p>
-      </section>
+      </div>
     </section>
   </main>
 
@@ -698,7 +696,7 @@
       </a>
 
       <div class="footer-bottom">
-        <span>Гибрат Асылхан · Performance-маркетолог и product manager</span>
+        <span>Гибрат Асылхан · Таргетолог</span>
         <span>© 2026</span>
       </div>
     </div>
@@ -717,22 +715,6 @@
   </dialog>
 
   <script>
-    const caseMenuButtons = document.querySelectorAll(".case-menu button");
-
-    caseMenuButtons.forEach(button => {
-      button.addEventListener("click", () => {
-        const willOpen = button.getAttribute("aria-expanded") === "false";
-
-        caseMenuButtons.forEach(option => {
-          const expanded = option === button && willOpen;
-          const panel = document.getElementById(option.getAttribute("aria-controls"));
-
-          option.setAttribute("aria-expanded", String(expanded));
-          panel.hidden = !expanded;
-        });
-      });
-    });
-
     const cases = [
       [
         "87",
