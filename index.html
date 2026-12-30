@@ -286,10 +286,78 @@
 
     /* Карточки результатов */
 
+    .case-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .case-filters .pill {
+      min-height: 44px;
+      padding: 9px 17px;
+    }
+
+    .case-filters .pill[aria-pressed="true"] {
+      border-color: var(--green);
+      background: var(--green);
+      color: #fff;
+    }
+
+    .case-channel:not([hidden]) + .case-channel {
+      margin-top: 32px;
+    }
+
+    .case-channel-title {
+      margin: 0;
+      font-size: clamp(26px, 4vw, 38px);
+      line-height: 1.05;
+      letter-spacing: -.05em;
+    }
+
     .grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 14px;
+    }
+
+    .google-case {
+      padding: clamp(18px, 3vw, 25px);
+      border: 1px solid #dce4da;
+      border-radius: 22px;
+      background: #edf3e9;
+    }
+
+    .google-case h4 {
+      margin: 0;
+      font-size: clamp(18px, 2.4vw, 23px);
+      line-height: 1.25;
+      letter-spacing: -.035em;
+    }
+
+    .google-case p {
+      margin: 10px 0 0;
+      color: #536655;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .google-case .google-case-period {
+      margin-top: 5px;
+      font-size: 13px;
+    }
+
+    .google-case .google-case-result {
+      margin-top: 16px;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .google-case-result strong {
+      display: block;
+      font-size: clamp(32px, 5vw, 48px);
+      line-height: 1.05;
+      letter-spacing: -.055em;
     }
 
     .case {
@@ -642,13 +710,74 @@
       </div>
     </section>
 
-    <section class="panel" id="cases">
+    <section class="panel" id="cases" aria-labelledby="cases-title">
       <div class="section-head">
-        <h2>Результаты</h2>
-        <p>Нажмите на скриншот, чтобы увеличить</p>
+        <h2 id="cases-title">Результаты</h2>
       </div>
 
-      <div class="grid" id="grid"></div>
+      <div class="case-filters" role="group" aria-label="Фильтр по рекламным каналам">
+        <button class="pill light" type="button" aria-pressed="true" aria-controls="cases-meta cases-google">Все</button>
+        <button class="pill light" type="button" aria-pressed="false" aria-controls="cases-meta">Meta</button>
+        <button class="pill light" type="button" aria-pressed="false" aria-controls="cases-google">Google Ads</button>
+      </div>
+
+      <section class="case-channel" id="cases-meta" aria-labelledby="cases-meta-title">
+        <div class="section-head">
+          <h3 class="case-channel-title" id="cases-meta-title">Meta</h3>
+          <p>Нажмите на скриншот, чтобы увеличить</p>
+        </div>
+
+        <div class="grid" id="grid"></div>
+      </section>
+
+      <section class="case-channel" id="cases-google" aria-labelledby="cases-google-title">
+        <div class="section-head">
+          <h3 class="case-channel-title" id="cases-google-title">Google Ads</h3>
+        </div>
+
+        <div class="grid">
+          <article class="google-case">
+            <h4>Поиск и видеореклама</h4>
+            <p class="google-case-period">1 августа — 20 октября 2026</p>
+            <p class="google-case-result"><strong>219</strong> конверсий в поиске по $6,46</p>
+            <p>
+              Поисковая кампания получила 2 520 кликов. Коэффициент конверсии составил 8,69%.
+              Видеокампания набрала 6 429 просмотров TrueView. Общий расход по двум кампаниям — $1 436,47.
+            </p>
+          </article>
+
+          <article class="google-case">
+            <h4>Конверсии и стоимость привлечения</h4>
+            <p class="google-case-period">1 июня 2023 — 24 сентября 2025</p>
+            <p class="google-case-result"><strong>≈2 550</strong> конверсий по $94,80</p>
+            <p>За отчётный период Google Ads зафиксировал около 31 900 кликов. Общий расход — около $242 тыс.</p>
+          </article>
+
+          <article class="google-case">
+            <h4>Результат кампании за месяц</h4>
+            <p class="google-case-period">Конец февраля — март 2023</p>
+            <p class="google-case-result"><strong>7</strong> конверсий по 3 862,96 грн</p>
+            <p>Кампания получила 4 900 показов. Общий расход составил 27 040,70 грн.</p>
+          </article>
+
+          <article class="google-case">
+            <h4>История крупного рекламного аккаунта</h4>
+            <p class="google-case-period">28 февраля 2018 — 30 июня 2025</p>
+            <p class="google-case-result"><strong>≈4 710</strong> конверсий по $214</p>
+            <p>
+              Это итог по аккаунту за весь отчётный период. Средняя цена клика — $21,56,
+              общий расход — около $1,01 млн.
+            </p>
+          </article>
+
+          <article class="google-case">
+            <h4>Demand Gen и Performance Max</h4>
+            <p class="google-case-period">Май — август 2025</p>
+            <p class="google-case-result"><strong>≈750 тыс.</strong> показов по сводке аккаунта</p>
+            <p>За тот же период в сводке аккаунта отражено около 100 конверсий.</p>
+          </article>
+        </div>
+      </section>
     </section>
 
     <section class="panel about" id="about">
@@ -715,6 +844,23 @@
   </dialog>
 
   <script>
+    const caseFilters = document.querySelectorAll(".case-filters button");
+    const caseChannels = document.querySelectorAll(".case-channel");
+
+    caseFilters.forEach(filter => {
+      filter.addEventListener("click", () => {
+        const visibleChannels = filter.getAttribute("aria-controls").split(" ");
+
+        caseFilters.forEach(option => {
+          option.setAttribute("aria-pressed", String(option === filter));
+        });
+
+        caseChannels.forEach(channel => {
+          channel.hidden = !visibleChannels.includes(channel.id);
+        });
+      });
+    });
+
     const cases = [
       [
         "87",
