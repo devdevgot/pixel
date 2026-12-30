@@ -322,6 +322,8 @@
     }
 
     .google-case {
+      display: flex;
+      flex-direction: column;
       padding: clamp(18px, 3vw, 25px);
       border: 1px solid #dce4da;
       border-radius: 22px;
@@ -427,6 +429,30 @@
       margin-top: 14px;
       font-size: 13px;
       font-weight: 700;
+    }
+
+    .google-case-preview {
+      margin-top: auto;
+      padding: 16px 0 0;
+      border: 0;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--green);
+      text-align: left;
+    }
+
+    .google-case-preview .preview {
+      height: auto;
+      aspect-ratio: 2 / 1;
+    }
+
+    .google-case-preview .open {
+      display: block;
+      margin-top: 8px;
+    }
+
+    .google-case-preview:hover .open {
+      text-decoration: underline;
     }
 
     /* Обо мне */
@@ -733,6 +759,7 @@
       <section class="case-channel" id="cases-google" aria-labelledby="cases-google-title">
         <div class="section-head">
           <h3 class="case-channel-title" id="cases-google-title">Google Ads</h3>
+          <p>Нажмите на скриншот, чтобы увеличить</p>
         </div>
 
         <div class="grid">
@@ -744,6 +771,19 @@
               Поисковая кампания получила 2 520 кликов. Коэффициент конверсии составил 8,69%.
               Видеокампания набрала 6 429 просмотров TrueView. Общий расход по двум кампаниям — $1 436,47.
             </p>
+
+            <button class="google-case-preview" type="button" aria-label="Увеличить скриншот поисковой и видеокампаний">
+              <span class="preview">
+                <img
+                  src="assets/google-ads/search-and-video.jpg"
+                  alt="Отчёт Google Ads по поисковой и видеокампании"
+                  width="1261"
+                  height="730"
+                  loading="lazy"
+                >
+              </span>
+              <span class="open">Посмотреть скриншот</span>
+            </button>
           </article>
 
           <article class="google-case">
@@ -751,6 +791,19 @@
             <p class="google-case-period">1 июня 2023 — 24 сентября 2025</p>
             <p class="google-case-result"><strong>≈2 550</strong> конверсий по $94,80</p>
             <p>За отчётный период Google Ads зафиксировал около 31 900 кликов. Общий расход — около $242 тыс.</p>
+
+            <button class="google-case-preview" type="button" aria-label="Увеличить скриншот с конверсиями и стоимостью привлечения">
+              <span class="preview">
+                <img
+                  src="assets/google-ads/conversion-cost.jpg"
+                  alt="Сводка Google Ads с кликами, конверсиями и расходами"
+                  width="1210"
+                  height="625"
+                  loading="lazy"
+                >
+              </span>
+              <span class="open">Посмотреть скриншот</span>
+            </button>
           </article>
 
           <article class="google-case">
@@ -758,6 +811,19 @@
             <p class="google-case-period">Конец февраля — март 2023</p>
             <p class="google-case-result"><strong>7</strong> конверсий по 3 862,96 грн</p>
             <p>Кампания получила 4 900 показов. Общий расход составил 27 040,70 грн.</p>
+
+            <button class="google-case-preview" type="button" aria-label="Увеличить скриншот с результатами за месяц">
+              <span class="preview">
+                <img
+                  src="assets/google-ads/monthly-results.jpg"
+                  alt="Отчёт Google Ads за месяц с расходами в гривнах"
+                  width="1200"
+                  height="657"
+                  loading="lazy"
+                >
+              </span>
+              <span class="open">Посмотреть скриншот</span>
+            </button>
           </article>
 
           <article class="google-case">
@@ -768,6 +834,19 @@
               Это итог по аккаунту за весь отчётный период. Средняя цена клика — $21,56,
               общий расход — около $1,01 млн.
             </p>
+
+            <button class="google-case-preview" type="button" aria-label="Увеличить скриншот с историей рекламного аккаунта">
+              <span class="preview">
+                <img
+                  src="assets/google-ads/account-history.jpg"
+                  alt="Обзор рекламного аккаунта Google Ads за 2018–2025 годы"
+                  width="1280"
+                  height="506"
+                  loading="lazy"
+                >
+              </span>
+              <span class="open">Посмотреть скриншот</span>
+            </button>
           </article>
 
           <article class="google-case">
@@ -775,6 +854,19 @@
             <p class="google-case-period">Май — август 2025</p>
             <p class="google-case-result"><strong>≈750 тыс.</strong> показов по сводке аккаунта</p>
             <p>За тот же период в сводке аккаунта отражено около 100 конверсий.</p>
+
+            <button class="google-case-preview" type="button" aria-label="Увеличить скриншот кампаний Demand Gen и Performance Max">
+              <span class="preview">
+                <img
+                  src="assets/google-ads/demand-gen-performance-max.jpg"
+                  alt="Отчёт Google Ads по кампаниям Demand Gen и Performance Max"
+                  width="1280"
+                  height="609"
+                  loading="lazy"
+                >
+              </span>
+              <span class="open">Посмотреть скриншот</span>
+            </button>
           </article>
         </div>
       </section>
@@ -922,6 +1014,20 @@
     const viewer = document.querySelector("#viewer");
     const image = viewer.querySelector("img");
 
+    function showScreenshot(src, alt) {
+      image.src = src;
+      image.alt = alt;
+      viewer.showModal();
+    }
+
+    document.querySelectorAll(".google-case-preview").forEach(button => {
+      const preview = button.querySelector("img");
+
+      button.addEventListener("click", () => {
+        showScreenshot(preview.src, preview.alt);
+      });
+    });
+
     cases.forEach(([number, caption, src, alt]) => {
       const button = document.createElement("button");
 
@@ -948,9 +1054,7 @@
       `;
 
       button.addEventListener("click", () => {
-        image.src = src;
-        image.alt = alt;
-        viewer.showModal();
+        showScreenshot(src, alt);
       });
 
       grid.append(button);
